@@ -8,3 +8,4 @@
 - `mt !INSTALLFROM {username} {repository} {branch} {path-to-module-folder} {module}` - Install module from additional GitHub repository
 - `mt new {project type (mt prlist)} {project name} (path)` - Create new MT project by template
 - `mt prlist` - Show list of project types
+- `mt !INSTALLPIP {lib}` - Install Python library
