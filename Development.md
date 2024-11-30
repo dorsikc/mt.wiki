@@ -1,5 +1,5 @@
 # Function list
-_(Functions after 02.1)_
+_(Functions >= 02.1)_
 - `OnInit()` - Code on init ScriptShell
 - `OnExecute(*full_command)` - Code on executing command
 - `OnModuleList()` - Code on printing command `mt list`
