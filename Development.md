@@ -1,7 +1,7 @@
 # Function list
-_(Functions >= 02.1)_
-- `OnInit()` - Code on init ScriptShell
-- `OnExecute(*full_command)` - Code on executing command
+_(Functions >= 1vr)_
+- (REMOVED) `OnInit()` - Code on init ScriptShell
+- (REMOVED) `OnExecute(*full_command)` - Code on executing command
 - `OnModuleList()` - Code on printing command `mt list`
 - `PostInit()` - Code after init
 - `OnExit()` - Code before exit with `-e`/`-exit`
@@ -10,9 +10,12 @@ _(Functions >= 02.1)_
 - `OnClearing()` - Code before clearing console
 
 # Project types
-- Module - Template of MT module
-- Console - Basic console application template
-- dev_multifile - Test of MultiFiling
+Using: `mt new {project type} {name} (path)`
+- `project Module` - Template of MT module
+- `project Console` - Basic console application template
+- `project dev_multifile` - Test of MultiFiling
+- `project dev_command` - Test of commands on creating project
+- `dotnet <something>` - Creating a new .NET project
 
 # Let's go!
 ### Modules
