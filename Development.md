@@ -22,3 +22,14 @@ Using: `mt new {project type} {name} (path)`
 1. Create new module with `mt new module {module-name} (path)`
 2. Open "module.py" in directory
 3. Make code!
+
+### Example of new command
+```
+def OnExecute(*s: list):
+    MT.HelpMessage["mt test"] = "My command!"
+
+    if len(s) > 1:
+        if s[1] == "test":
+            print("Test executed")
+            return "break"
+```
