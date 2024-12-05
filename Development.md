@@ -4,7 +4,7 @@ _(Functions >= 1vr)_
 - `OnExecute(*full_command)` - Code on executing command
 - `OnModuleList()` - Code on printing command `mt list`
 - (REMOVED) `PostInit()` - Code after init
-- `OnExit()` - Code before exit with `-e`/`-exit`
+- (REMOVED) `OnExit()` - Code before exit with `-e`/`-exit`
 - `OnRestart()` - Code before restarting with `-r`/`-restart`/`reload`
 - `OnExecuteWin()` - Code before executing Windows command (yes, with `win`)
 - `OnClearing()` - Code before clearing console
